@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Likitha V — Junior Software Engineer | DevOps</title>
+<meta name="description" content="Portfolio of Likitha V, a Junior Software Engineer specializing in DevOps — AWS, Docker, Jenkins, Kubernetes, CI/CD and Linux automation.">
+<meta name="keywords" content="Likitha V, DevOps Engineer, AWS, Docker, Jenkins, Kubernetes, CI/CD, Software Engineer, Bengaluru">
+<meta name="author" content="Likitha V">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Likitha V — Junior Software Engineer | DevOps">
+<meta property="og:description" content="DevOps-focused Junior Software Engineer skilled in AWS, Docker, Jenkins, Kubernetes and CI/CD automation.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/profile.jpg">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/><text x=%2250%22 y=%2266%22 font-size=%2255%22 fill=%22%2338bdf8%22 font-family=%22monospace%22 text-anchor=%22middle%22>L</text></svg>">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Styles -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div id="loading-screen" aria-hidden="true">
+  <div class="loader-pipeline">
+    <span class="loader-dot"></span><span class="loader-dot"></span><span class="loader-dot"></span><span class="loader-dot"></span>
+  </div>
+  <p class="loader-label">deploying portfolio…</p>
+</div>
+
+<!-- ============ CURSOR + AMBIENT ============ -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+<div class="mouse-glow"></div>
+<div id="scroll-progress"></div>
+
+<!-- ============ BACKGROUND LAYERS ============ -->
+<canvas id="particle-canvas"></canvas>
+<div class="bg-layer">
+  <div class="bg-glow bg-glow--a"></div>
+  <div class="bg-glow bg-glow--b"></div>
+  <div class="bg-grid"></div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="brand"><span class="brand-dot"></span>likitha<span style="color:var(--accent-sky)">.</span>dev</a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home"><span class="idx">~/</span>home</a>
+      <a href="#about"><span class="idx">~/</span>about</a>
+      <a href="#skills"><span class="idx">~/</span>skills</a>
+      <a href="#experience"><span class="idx">~/</span>experience</a>
+      <a href="#projects"><span class="idx">~/</span>projects</a>
+      <a href="#education"><span class="idx">~/</span>education</a>
+      <a href="#contact"><span class="idx">~/</span>contact</a>
+    </nav>
+
+    <a href="#contact" class="nav-cta">Let's talk →</a>
+
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="nav-mobile" aria-label="Mobile">
+    <a href="#home">~/ home</a>
+    <a href="#about">~/ about</a>
+    <a href="#skills">~/ skills</a>
+    <a href="#experience">~/ experience</a>
+    <a href="#projects">~/ projects</a>
+    <a href="#education">~/ education</a>
+    <a href="#certifications">~/ certifications</a>
+    <a href="#contact">~/ contact</a>
+    <a href="#contact" class="nav-cta">Let's talk →</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div class="hero-copy">
+      <div class="hero-kicker"><span class="status-dot"></span> Open to new opportunities</div>
+      <h1 class="hero-name">Hi, I'm <span class="grad">Likitha V</span></h1>
+      <p class="hero-role"><span id="typed-role"></span><span class="caret"></span></p>
+      <p class="hero-desc">Dedicated Junior Software Engineer with hands-on experience in the DevOps domain — skilled in AWS, Git, Docker, Jenkins, Kubernetes, Linux and CI/CD pipelines. Passionate about cloud automation and building scalable, reliable software.</p>
+
+      <div class="hero-actions">
+        <a href="assets/resume.pdf" download class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+          Download Resume
+        </a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+
+      <div class="hero-socials">
+        <a class="social-btn" href="https://github.com/Likitha-Vendi" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.07.78 2.16v3.2c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+        </a>
+        <a class="social-btn" href="https://www.linkedin.com/in/likitha-vendi" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.83v1.64h.05c.53-1 1.84-2.06 3.78-2.06C21.6 8.58 22 11.3 22 14.75V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21h-4V9Z"/></svg>
+        </a>
+        <a class="social-btn" href="mailto:likitha.vendi@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4V4Z"/><path d="M4 6l8 7 8-7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-ring"></div>
+        <div class="hero-photo">
+          <img src="images/profile.jpg" alt="Portrait of Likitha V" loading="lazy">
+        </div>
+
+        <div class="hero-badge glass-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6m0 8v6m10-10h-6M8 12H2m15.5-7.5-4.2 4.2M10.7 13.3l-4.2 4.2m0-13 4.2 4.2m6.6 6.6 4.2 4.2"/></svg>
+          DevOps Ready
+        </div>
+        <div class="hero-badge hero-badge-top glass-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+          Bengaluru, IN
+        </div>
+      </div>
+
+      <div class="hero-terminal glass-card">
+        <div class="term-bar">
+          <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
+          <span style="margin-left:auto;color:var(--ink-500);font-size:.62rem;">deploy.sh</span>
+        </div>
+        <div class="term-body" id="term-body"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hero-scroll-cue">
+    <span>scroll</span>
+    <div class="scroll-mouse"><span></span></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">01 · About</p>
+      <h2 class="section-title">Getting to know me</h2>
+      <p class="section-sub">A closer look at my background, education and what drives me as an engineer.</p>
+    </div>
+
+    <div class="about-grid">
+      <div data-reveal="left">
+        <div class="glass-card about-card">
+          <div class="about-photo">
+            <img src="images/profile.jpg" alt="Likitha V" loading="lazy">
+          </div>
+        </div>
+        <div class="glass-card about-meta" style="margin-top:1.2rem;">
+          <li><span>Name</span><span>Likitha V</span></li>
+          <li><span>Role</span><span>Junior Software Engineer</span></li>
+          <li><span>Focus</span><span>DevOps &amp; Cloud</span></li>
+          <li><span>Location</span><span>Bengaluru, India</span></li>
+          <li><span>Email</span><span>likitha.vendi@gmail.com</span></li>
+          <li><span>Phone</span><span>+91 7760050165</span></li>
+        </div>
+      </div>
+
+      <div data-reveal="right">
+        <div class="about-text">
+          <p><strong style="color:var(--ink-100)">Career objective.</strong> I'm a dedicated Junior Software Engineer with hands-on experience in the DevOps domain, skilled in AWS, Git, Docker, Jenkins, Kubernetes, Linux, CI/CD pipelines, and automation concepts. I'm passionate about cloud technologies, infrastructure automation, continuous learning, and building scalable, reliable software solutions.</p>
+          <p>My journey started with a Bachelor's degree in Electronics and Communication Engineering, which gave me a strong foundation in systems thinking before I moved toward software and cloud infrastructure. Along the way I picked up Python, Java and C++ for problem-solving, and explored machine learning through an internship focused on predictive modelling.</p>
+          <p>Today, as part of a DevOps team, I work with Git, Docker, Jenkins, Kubernetes, Linux and AWS to support deployment workflows — assisting with CI/CD pipeline implementation, containerization, monitoring and infrastructure management.</p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="glass-card highlight-pill"><strong>4+</strong><span>Projects Built</span></div>
+          <div class="glass-card highlight-pill"><strong>4</strong><span>Certifications</span></div>
+          <div class="glass-card highlight-pill"><strong>5</strong><span>Languages</span></div>
+        </div>
+
+        <div class="about-langs">
+          <span class="lang-chip">English</span>
+          <span class="lang-chip">Kannada</span>
+          <span class="lang-chip">Telugu</span>
+          <span class="lang-chip">Tamil</span>
+          <span class="lang-chip">Hindi</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">02 · Skills</p>
+      <h2 class="section-title">Toolkit &amp; technologies</h2>
+      <p class="section-sub">The stack I use to build, ship and operate reliable software.</p>
+    </div>
+
+    <div class="skills-tabs" data-reveal>
+      <button class="skills-tab active" data-target="panel-cloud">Cloud &amp; DevOps</button>
+      <button class="skills-tab" data-target="panel-lang">Languages</button>
+      <button class="skills-tab" data-target="panel-web">Web &amp; Tools</button>
+      <button class="skills-tab" data-target="panel-vcs">Version Control</button>
+      <button class="skills-tab" data-target="panel-soft">Soft Skills</button>
+    </div>
+
+    <!-- Cloud & DevOps -->
+    <div class="skills-panel active" id="panel-cloud">
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.4 1.5A4 4 0 0 0 6 19h11.5Z"/></svg></span>
+          <span class="skill-name">AWS</span><span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="85"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span>
+          <span class="skill-name">Docker</span><span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="88"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3m10-10h-3M5 12H2m15.5-6.5-2.1 2.1M8.6 15.4l-2.1 2.1m0-11 2.1 2.1m8.8 8.8-2.1-2.1"/></svg></span>
+          <span class="skill-name">Jenkins</span><span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="80"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 3 7l9 5 9-5-9-5Z"/><path d="M3 12l9 5 9-5M3 17l9 5 9-5"/></svg></span>
+          <span class="skill-name">Kubernetes</span><span class="skill-pct">78%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="78"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17.5 12 22l8-4.5M4 12 12 16.5 20 12M4 6.5 12 11l8-4.5L12 2 4 6.5Z"/></svg></span>
+          <span class="skill-name">Linux Administration</span><span class="skill-pct">82%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="82"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 1l4 4-4 4M3 11V9a4 4 0 0 1 4-4h14M7 23l-4-4 4-4M21 13v2a4 4 0 0 1-4 4H3"/></svg></span>
+          <span class="skill-name">CI/CD Pipelines</span><span class="skill-pct">83%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="83"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 9h12M6 13h8"/></svg></span>
+          <span class="skill-name">Docker Hub</span><span class="skill-pct">75%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="75"></div></div>
+      </div>
+    </div>
+
+    <!-- Programming Languages -->
+    <div class="skills-panel" id="panel-lang">
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span>
+          <span class="skill-name">Python</span><span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="85"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span>
+          <span class="skill-name">Java</span><span class="skill-pct">75%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="75"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span>
+          <span class="skill-name">C++</span><span class="skill-pct">70%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="70"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span>
+          <span class="skill-name">C (Basics)</span><span class="skill-pct">55%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="55"></div></div>
+      </div>
+    </div>
+
+    <!-- Web & Tools -->
+    <div class="skills-panel" id="panel-web">
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4m8-12-4 16"/></svg></span>
+          <span class="skill-name">HTML</span><span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="80"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg></span>
+          <span class="skill-name">Jupyter Notebook</span><span class="skill-pct">78%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="78"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
+          <span class="skill-name">VS Code</span><span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="88"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 3 7l9 5 9-5-9-5Z"/><path d="M3 17l9 5 9-5"/></svg></span>
+          <span class="skill-name">Maven</span><span class="skill-pct">70%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="70"></div></div>
+      </div>
+    </div>
+
+    <!-- Version Control -->
+    <div class="skills-panel" id="panel-vcs">
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 8v8M8 6h4a4 4 0 0 1 4 4"/></svg></span>
+          <span class="skill-name">Git</span><span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="88"></div></div>
+      </div>
+      <div class="glass-card hover-lift skill-card" data-reveal>
+        <div class="skill-top">
+          <span class="skill-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.07.78 2.16v3.2c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg></span>
+          <span class="skill-name">GitHub</span><span class="skill-pct">86%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-pct="86"></div></div>
+      </div>
+    </div>
+
+    <!-- Soft Skills -->
+    <div class="skills-panel" id="panel-soft">
+      <div class="soft-skills" data-reveal>
+        <span class="glass-card soft-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Team Collaboration</span>
+        <span class="glass-card soft-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Time Management</span>
+        <span class="glass-card soft-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.5 2A5.5 5.5 0 0 0 4 7.5c0 4.5 5.5 9 5.5 9s5.5-4.5 5.5-9A5.5 5.5 0 0 0 9.5 2Z"/></svg>Continuous Learning</span>
+        <span class="glass-card soft-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg>Problem Solving</span>
+        <span class="glass-card soft-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z"/></svg>Communication</span>
+        <span class="glass-card soft-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>Adaptability</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">03 · Experience</p>
+      <h2 class="section-title">Where I've worked</h2>
+      <p class="section-sub">My professional path so far, from machine learning to DevOps.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item is-current" data-reveal="left">
+        <div class="timeline-node"></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-head">
+            <span class="timeline-role">Junior Software Engineer — DevOps Team</span>
+            <span class="timeline-period">Present</span>
+          </div>
+          <p class="timeline-org">Hourly Recruit</p>
+          <ul class="timeline-list">
+            <li>Working with Git, Docker, Jenkins, Kubernetes, Linux and AWS to support DevOps workflows.</li>
+            <li>Assisting in CI/CD pipeline implementation, application deployment and automation tasks.</li>
+            <li>Supporting containerization, deployment, monitoring and infrastructure management.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-reveal="left">
+        <div class="timeline-node"></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-head">
+            <span class="timeline-role">Machine Learning Intern</span>
+            <span class="timeline-period">Aug 2022 – Oct 2022</span>
+          </div>
+          <p class="timeline-org">Anspro Technologies</p>
+          <ul class="timeline-list">
+            <li>Developed a Bike Rental Demand Prediction model using Python and machine learning algorithms.</li>
+            <li>Performed data analysis and model evaluation using Pandas, NumPy and Jupyter Notebook.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">04 · Projects</p>
+      <h2 class="section-title">Things I've built</h2>
+      <p class="section-sub">A selection of DevOps, cloud and machine-learning projects.</p>
+    </div>
+
+    <div class="project-filters" data-reveal>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="devops">DevOps</button>
+      <button class="filter-btn" data-filter="cloud">Cloud</button>
+      <button class="filter-btn" data-filter="ml">Machine Learning</button>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="glass-card hover-lift project-card" data-tags="devops cloud" data-reveal="scale">
+        <div class="project-media">
+          <img src="images/project1.png" alt="Employee Management System architecture diagram placeholder" loading="lazy">
+          <div class="project-media-overlay">
+            <div class="project-tags-float">
+              <span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">Kubernetes</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Employee Management System — DevOps CI/CD Pipeline</h3>
+          <p class="project-desc">Built and deployed a Spring Boot and React application with a fully automated CI/CD pipeline. — Hourly Recruit</p>
+          <ul class="project-features">
+            <li>Automated build, containerization and CI/CD pipeline</li>
+            <li>Kubernetes deployment orchestrated with Minikube</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">Docker Hub</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Likitha-Vendi" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.07.78 2.16v3.2c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="glass-card hover-lift project-card" data-tags="cloud devops" data-reveal="scale">
+        <div class="project-media">
+          <img src="images/project2.png" alt="AWS backup automation diagram placeholder" loading="lazy">
+          <div class="project-media-overlay">
+            <div class="project-tags-float">
+              <span class="tag">AWS Lambda</span><span class="tag">EventBridge</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">AWS Backup Automation using Lambda</h3>
+          <p class="project-desc">Automated AWS backup scheduling to reduce manual overhead and improve retention reliability. — Besant Technologies</p>
+          <ul class="project-features">
+            <li>Automated scheduling with Lambda, EventBridge, CloudWatch and SNS</li>
+            <li>EBS snapshot life-cycle management for optimized storage &amp; retention</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">AWS</span><span class="tag">CloudWatch</span><span class="tag">SNS</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Likitha-Vendi" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.07.78 2.16v3.2c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="glass-card hover-lift project-card" data-tags="cloud devops" data-reveal="scale">
+        <div class="project-media">
+          <img src="images/project3.png" alt="Linux server deployment on AWS placeholder" loading="lazy">
+          <div class="project-media-overlay">
+            <div class="project-tags-float">
+              <span class="tag">EC2</span><span class="tag">Apache</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Linux Server Deployment on AWS</h3>
+          <p class="project-desc">Configured and maintained Linux-based cloud environments for application hosting. — Besant Technologies</p>
+          <ul class="project-features">
+            <li>Configured Linux EC2 instances and deployed Apache web server</li>
+            <li>Managed LVM storage for provisioning &amp; system maintenance</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">AWS EC2</span><span class="tag">Linux</span><span class="tag">LVM</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Likitha-Vendi" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.07.78 2.16v3.2c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="glass-card hover-lift project-card" data-tags="ml" data-reveal="scale">
+        <div class="project-media">
+          <img src="images/project4.png" alt="Fruit harvesting stage estimation placeholder" loading="lazy">
+          <div class="project-media-overlay">
+            <div class="project-tags-float">
+              <span class="tag">Machine Learning</span><span class="tag">93% Accuracy</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Fruit Harvesting Stage Estimation using ML</h3>
+          <p class="project-desc">An image-processing model that estimates fruit harvesting stages. — Academic Project</p>
+          <ul class="project-features">
+            <li>Achieved 93% accuracy in classification</li>
+            <li>Classified fruits by color, texture and size</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag">Python</span><span class="tag">Image Processing</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Likitha-Vendi" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.07.78 2.16v3.2c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">05 · Education</p>
+      <h2 class="section-title">Academic background</h2>
+      <p class="section-sub">The foundation behind my engineering and problem-solving skills.</p>
+    </div>
+
+    <div class="edu-timeline">
+      <div class="edu-item" data-reveal="left">
+        <div class="edu-node"></div>
+        <div class="glass-card edu-card">
+          <div>
+            <p class="edu-degree">Bachelor of Engineering — Electronics &amp; Communication</p>
+            <p class="edu-school">Vemana Institute of Technology</p>
+            <p class="edu-year">2023</p>
+          </div>
+          <span class="edu-score">CGPA 7 / 10</span>
+        </div>
+      </div>
+
+      <div class="edu-item" data-reveal="left">
+        <div class="edu-node"></div>
+        <div class="glass-card edu-card">
+          <div>
+            <p class="edu-degree">12th — PCMC</p>
+            <p class="edu-school">Jawahar Navodaya Vidyalaya Vidya Nagar School</p>
+            <p class="edu-year">2019</p>
+          </div>
+          <span class="edu-score">77%</span>
+        </div>
+      </div>
+
+      <div class="edu-item" data-reveal="left">
+        <div class="edu-node"></div>
+        <div class="glass-card edu-card">
+          <div>
+            <p class="edu-degree">10th — KSEEB</p>
+            <p class="edu-school">DBM and RJS High School</p>
+            <p class="edu-year">2017</p>
+          </div>
+          <span class="edu-score">85%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section id="certifications">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">06 · Certifications</p>
+      <h2 class="section-title">Credentials &amp; training</h2>
+      <p class="section-sub">Certifications that back up my cloud and DevOps skill set.</p>
+    </div>
+
+    <div class="certs-grid">
+      <div class="glass-card hover-lift cert-card" data-reveal="scale">
+        <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg></span>
+        <div>
+          <p class="cert-name">AWS Cloud, Linux Administration &amp; DevOps</p>
+          <p class="cert-org">Besant Technologies</p>
+          <span class="cert-year">2026</span>
+        </div>
+      </div>
+
+      <div class="glass-card hover-lift cert-card" data-reveal="scale">
+        <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg></span>
+        <div>
+          <p class="cert-name">CCNA, Python &amp; Microsoft Azure</p>
+          <p class="cert-org">Besant Technologies</p>
+          <span class="cert-year">2026 · In progress</span>
+        </div>
+        <span class="cert-badge">Pursuing</span>
+      </div>
+
+      <div class="glass-card hover-lift cert-card" data-reveal="scale">
+        <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg></span>
+        <div>
+          <p class="cert-name">Certificate of Cloud Computing</p>
+          <p class="cert-org">MNP Technologies</p>
+          <span class="cert-year">2024</span>
+        </div>
+      </div>
+
+      <div class="glass-card hover-lift cert-card" data-reveal="scale">
+        <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg></span>
+        <div>
+          <p class="cert-name">Certificate of Scilab Training</p>
+          <p class="cert-org">Spoken Tutorial, IIT Bombay</p>
+          <span class="cert-year">2021</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section id="achievements">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">07 · Achievements</p>
+      <h2 class="section-title">Highlights at a glance</h2>
+      <p class="section-sub">A quick snapshot of impact and output across my work so far.</p>
+    </div>
+
+    <div class="achieve-grid">
+      <div class="glass-card hover-lift achieve-card" data-reveal="scale">
+        <span class="achieve-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg></span>
+        <p class="achieve-num"><span class="counter" data-count="93" data-suffix="%">0%</span></p>
+        <p class="achieve-label">Model accuracy — Fruit Harvesting Stage Estimation</p>
+      </div>
+      <div class="glass-card hover-lift achieve-card" data-reveal="scale">
+        <span class="achieve-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span>
+        <p class="achieve-num"><span class="counter" data-count="4" data-suffix="+">0+</span></p>
+        <p class="achieve-label">Hands-on DevOps &amp; cloud projects delivered</p>
+      </div>
+      <div class="glass-card hover-lift achieve-card" data-reveal="scale">
+        <span class="achieve-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg></span>
+        <p class="achieve-num"><span class="counter" data-count="4" data-suffix="">0</span></p>
+        <p class="achieve-label">Professional certifications in cloud &amp; DevOps</p>
+      </div>
+      <div class="glass-card hover-lift achieve-card" data-reveal="scale">
+        <span class="achieve-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21v-7m0 0V3m0 11h16M4 14l4-4 4 3 8-8"/></svg></span>
+        <p class="achieve-num"><span class="counter" data-count="5" data-suffix="">0</span></p>
+        <p class="achieve-label">Languages spoken fluently</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESUME STRIP ============ -->
+<section style="padding:3rem 0;">
+  <div class="container">
+    <div class="glass-card resume-strip" data-reveal="scale">
+      <div style="position:relative;z-index:1;">
+        <h3>Want the full picture?</h3>
+        <p>Download my complete resume as a PDF — experience, projects, education and certifications in one place.</p>
+      </div>
+      <a href="assets/resume.pdf" download class="btn btn-primary" style="position:relative;z-index:1;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+        Download Resume
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow">08 · Contact</p>
+      <h2 class="section-title">Let's build something together</h2>
+      <p class="section-sub">Have an opportunity or question? I'd love to hear from you.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div data-reveal="left">
+        <div class="glass-card contact-info-card">
+          <div class="contact-row">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4V4Z"/><path d="M4 6l8 7 8-7"/></svg></span>
+            <div>
+              <p class="contact-label">Email</p>
+              <p class="contact-value">likitha.vendi@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.94.7 2.86a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.22-1.27a2 2 0 0 1 2.11-.45c.92.34 1.87.57 2.86.7A2 2 0 0 1 22 16.92Z"/></svg></span>
+            <div>
+              <p class="contact-label">Phone</p>
+              <p class="contact-value">+91 7760050165</p>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div>
+              <p class="contact-label">Location</p>
+              <p class="contact-value">Bengaluru, Karnataka, India</p>
+            </div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.07.78 2.16v3.2c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg></span>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <p class="contact-value">github.com/Likitha-Vendi</p>
+            </div>
+          </div>
+
+          <div class="map-placeholder">
+            <span class="map-tag">📍 Bengaluru, India</span>
+            <iframe title="Bengaluru location map" loading="lazy" src="https://www.google.com/maps?q=Bengaluru,Karnataka,India&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div data-reveal="right">
+        <form class="glass-card contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+              <p class="field-error">Please enter your full name.</p>
+            </div>
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              <p class="field-error">Enter a valid email address.</p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Let's collaborate" required>
+            <p class="field-error">Please add a subject.</p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about the opportunity or project…" required></textarea>
+            <p class="field-error">Message should be at least 10 characters.</p>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            Send Message
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>
+          </button>
+          <p class="form-note"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand"><span class="brand-dot"></span>likitha<span style="color:var(--accent-sky)">.</span>dev</a>
+        <p>Junior Software Engineer focused on DevOps, cloud automation and building reliable systems — based in Bengaluru, India.</p>
+        <div class="footer-socials">
+          <a class="social-btn" href="https://github.com/Likitha-Vendi" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.07.78 2.16v3.2c0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          </a>
+          <a class="social-btn" href="https://www.linkedin.com/in/likitha-vendi" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.83v1.64h.05c.53-1 1.84-2.06 3.78-2.06C21.6 8.58 22 11.3 22 14.75V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21h-4V9Z"/></svg>
+          </a>
+          <a class="social-btn" href="mailto:likitha.vendi@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4V4Z"/><path d="M4 6l8 7 8-7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-heading">Quick Links</p>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-heading">More</p>
+        <ul class="footer-links">
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="assets/resume.pdf" download>Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Likitha V. All rights reserved.</span>
+      <span class="footer-thanks">// thank you for visiting :)</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ BACK TO TOP ============ -->
+<button id="back-to-top" class="btn-ghost glass-card" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="js/script.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
